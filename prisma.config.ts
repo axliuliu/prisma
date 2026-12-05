@@ -5,7 +5,7 @@ import { prismaCloud, prismaState } from "@prisma/composer-prisma-cloud/control"
 
 export default definePrismaConfig({
   composer: composer({
-    entry: "./module.ts",
+    entry: "./module.mjs",
     extensions: [
       prismaCloud({ region: "ap-northeast-1" }),
       nodeBuild(),
